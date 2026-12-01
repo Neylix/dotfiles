@@ -1,4 +1,5 @@
 [sie][DeepFilterNet#0]
-attenuationLimit=80
+attenuationLimit=45
 minProcessingThreshold=-5
+model=1
 postFilterBeta=0.019999999552965164
