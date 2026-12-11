@@ -91,6 +91,19 @@ return {
           desc = "Declaration of current symbol",
           cond = "textDocument/declaration",
         },
+        -- Select first element of definitions list without opening quickfix list
+        gd = {
+          function()
+            vim.lsp.buf.definition {
+              on_list = function(what)
+                vim.fn.setqflist({}, " ", what)
+                vim.cmd "cfirst"
+              end,
+            }
+          end,
+          desc = "Definition of current symbol",
+          cond = "textDocument/definition",
+        },
         ["<Leader>uY"] = {
           function() require("astrolsp.toggles").buffer_semantic_tokens() end,
           desc = "Toggle LSP semantic highlight (buffer)",
