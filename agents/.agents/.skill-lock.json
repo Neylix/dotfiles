@@ -27,16 +27,6 @@
       "sourceUrl": "https://github.com/vercel-labs/skills.git",
       "updatedAt": "2026-12-22T17:14:05.905Z"
     },
-    "git-cleanup": {
-      "installedAt": "2026-10-22T09:16:25.143Z",
-      "ref": "06e2eb00bc1b80e3f0ed54c030237e2b70af2c0b",
-      "skillFolderHash": "7c313f086f93bfaf2b1a772e127d8ec56cb05a84",
-      "skillPath": "plugins/compound-engineering/skills/ce-clean-gone-branches/SKILL.md",
-      "source": "everyinc/compound-engineering-plugin",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/everyinc/compound-engineering-plugin.git",
-      "updatedAt": "2026-10-22T09:16:25.143Z"
-    },
     "unslop": {
       "commit": "e58dd043600587dbaf58ba315e7f2b38373eeb43",
       "installedAt": "2026-10-02T09:30:28.441Z",

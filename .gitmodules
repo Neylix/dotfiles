@@ -1,0 +1,4 @@
+[submodule "harness/Harness/config/elixir/vendor/claude-elixir-phoenix"]
+	path = harness/Harness/config/elixir/vendor/claude-elixir-phoenix
+	url = https://github.com/oliver-kriska/claude-elixir-phoenix.git
+	branch = main
