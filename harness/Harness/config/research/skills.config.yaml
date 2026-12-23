@@ -1,0 +1,4 @@
+agents:
+  default:
+    - opencode
+gitignore: false

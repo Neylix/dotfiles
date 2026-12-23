@@ -19,6 +19,7 @@ A domain that is not listed is not loaded. Paths must be absolute or start with 
 
 - `common-dev`: calls the `setup()` of the npm plugin `@dietrichgebert/ponytail`, registers the skills in `common-dev/skills/` (currently the local `git-cleanup`) and `common-dev/.agents/skills/`, then registers the `context7` MCP server with `npx -y @upstash/context7-mcp`. The API key comes from `CONTEXT7_API_KEY` when that variable is set.
 - `elixir`: registers the skills from the checkout `vendor/claude-elixir-phoenix/targets/opencode/skills`, then the `tidewave` MCP server using `TIDEWAVE_URL` for its URL, defaulting to `http://localhost:4000/tidewave/mcp`.
+- `research`: registers the local skills `deep-research` and `research-report` from `research/skills/`, the npx-managed skills `humanizer` and `humaniseur-fr` from `research/.agents/skills/`, the `researcher` subagent from `research/agents/researcher.md`, then the `browse` MCP server with `~/.local/bin/browse mcp` and `cwd` set to `$HOME`.
 
 `readDomainSkills()` from `lib/skills.js` loads both `<domain>/skills/` and `<domain>/.agents/skills/`. It reads the frontmatter and sets `path` so supporting files resolve.
 
