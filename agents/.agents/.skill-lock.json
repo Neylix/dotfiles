@@ -1,36 +1,4 @@
 {
-  "version": 3,
-  "skills": {
-    "unslop": {
-      "source": "cursor/plugins",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/cursor/plugins.git",
-      "skillPath": "pstack/skills/unslop/SKILL.md",
-      "skillFolderHash": "3319d5baa095167501a128703a008446dd099d0c",
-      "installedAt": "2026-10-02T09:30:28.441Z",
-      "updatedAt": "2026-11-19T17:19:20.916Z",
-      "commit": "e58dd043600587dbaf58ba315e7f2b38373eeb43"
-    },
-    "find-skills": {
-      "source": "vercel-labs/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/vercel-labs/skills.git",
-      "skillPath": "skills/find-skills/SKILL.md",
-      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
-      "installedAt": "2026-10-02T09:30:37.928Z",
-      "updatedAt": "2026-10-02T09:30:37.928Z"
-    },
-    "git-cleanup": {
-      "source": "everyinc/compound-engineering-plugin",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/everyinc/compound-engineering-plugin.git",
-      "ref": "06e2eb00bc1b80e3f0ed54c030237e2b70af2c0b",
-      "skillPath": "plugins/compound-engineering/skills/ce-clean-gone-branches/SKILL.md",
-      "skillFolderHash": "7c313f086f93bfaf2b1a772e127d8ec56cb05a84",
-      "installedAt": "2026-10-22T09:16:25.143Z",
-      "updatedAt": "2026-10-22T09:16:25.143Z"
-    }
-  },
   "dismissed": {
     "findSkillsPrompt": true
   },
@@ -47,5 +15,38 @@
     "opencode",
     "warp",
     "zed"
-  ]
+  ],
+  "skills": {
+    "find-skills": {
+      "commit": "248fea646fa7fdc2ebee05b7c083550047bc884b",
+      "installedAt": "2026-10-02T09:30:37.928Z",
+      "skillFolderHash": "6cb366873ddff7901347c9518a34e9c0a828eaa0",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "updatedAt": "2026-12-22T17:14:05.905Z"
+    },
+    "git-cleanup": {
+      "installedAt": "2026-10-22T09:16:25.143Z",
+      "ref": "06e2eb00bc1b80e3f0ed54c030237e2b70af2c0b",
+      "skillFolderHash": "7c313f086f93bfaf2b1a772e127d8ec56cb05a84",
+      "skillPath": "plugins/compound-engineering/skills/ce-clean-gone-branches/SKILL.md",
+      "source": "everyinc/compound-engineering-plugin",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/everyinc/compound-engineering-plugin.git",
+      "updatedAt": "2026-10-22T09:16:25.143Z"
+    },
+    "unslop": {
+      "commit": "e58dd043600587dbaf58ba315e7f2b38373eeb43",
+      "installedAt": "2026-10-02T09:30:28.441Z",
+      "skillFolderHash": "3319d5baa095167501a128703a008446dd099d0c",
+      "skillPath": "pstack/skills/unslop/SKILL.md",
+      "source": "cursor/plugins",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/cursor/plugins.git",
+      "updatedAt": "2026-11-19T17:19:20.916Z"
+    }
+  },
+  "version": 3
 }
