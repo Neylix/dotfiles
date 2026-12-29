@@ -34,7 +34,7 @@ export default {
         agent.description = researcher.description
         agent.mode = researcher.mode
         agent.system = researcher.system
-        if (researcher.permissions) agent.permissions = researcher.permissions
+        if (researcher.permissions) agent.permissions = [...agent.permissions, ...researcher.permissions]
       })
     })
 
